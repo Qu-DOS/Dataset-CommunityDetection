@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/1077662447.svg)](https://doi.org/10.5281/zenodo.17370412)
+
 ## Dataset-CommunityDetection
 Datasets used in the work [https://arxiv.org/abs/2412.13160](https://arxiv.org/abs/2412.13160).
 
